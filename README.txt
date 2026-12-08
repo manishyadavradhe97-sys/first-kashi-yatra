@@ -1,13 +1,5 @@
 VARANASI TOUR WEBSITE
 
-Files:
-- index.html: complete responsive website (HTML, CSS and JavaScript-free interactions)
-- assets/varanasi-ghats-collage.png: illustrative six-ghat collage
+Extract the ZIP and keep index.html together with the pictures folder. Open index.html in a browser. All website images are stored locally in pictures/.
 
-How to view:
-1. Extract the ZIP file.
-2. Open the varanasi_tour_website folder.
-3. Double-click index.html to open it in Chrome, Edge or Firefox.
-
-The site works locally and does not require installation or API keys.
-Note: The ghat collage is illustrative, not a set of individually verified photographs.
+Image note: visuals are AI-generated illustrative travel images, not documentary photographs of each exact location.
